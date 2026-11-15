@@ -101,7 +101,7 @@ const App = observer(() => {
           <div className="position-absolute bottom-25 start-25 z-n1 translate-middle">
             <img
               alt="chips"
-              height={400}
+              height={350}
               src={myStore.product.startsWith("c") ? chips : ball}
             />
           </div>
