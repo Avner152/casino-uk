@@ -21,17 +21,12 @@ body {
   font-size: 14px;
   background-color: #000 !important;
   font-family: "Raleway", sans-serif;
-  /* background-image: url(./assets/bg.webp); */
   background-size: 100%;
   background-attachment: fixed;
   background-position: top center;
   background-repeat: no-repeat;
   position: relative;
   color: #000 !important;
-}
-
-body.casino {
-  /* background-image: url(./assets/bg.webp); */
 }
 
 .w-60 {
@@ -1002,10 +997,6 @@ a:hover {
     height: 100vh;
     width: 100vw;
     z-index: -1;
-  }
-
-  .casino-container {
-    background-image: url(./assets/bg-mobile.webp);
   }
 
   .sm-w-100 {
