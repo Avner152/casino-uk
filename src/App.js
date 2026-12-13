@@ -11,7 +11,7 @@ import MyRoutes from "./routes/MyRoutes";
 import Intro from "./components/Intro";
 import { Button, CloseButton, Modal } from "react-bootstrap";
 import { observer } from "mobx-react";
-import chips from "./assets/golden-chips.png";
+import casino from "./assets/casino.png";
 import trophy from "./assets/trophy.svg";
 import casinoHero from "./assets/hero.jpg";
 import bettingHero from "./assets/betting-hero.jpg";
@@ -98,8 +98,8 @@ const App = observer(() => {
           <div className="position-absolute bottom-25 start-25 z-n1 translate-middle">
             <img
               alt="chips"
-              height={400}
-              src={myStore.product.startsWith("c") ? chips : trophy}
+              height={220}
+              src={myStore.product.startsWith("c") ? casino : trophy}
             />
           </div>
 
