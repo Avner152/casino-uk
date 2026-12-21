@@ -53,7 +53,13 @@ const PortalSection = observer(({ captchaToken }) => {
         .then((res) => {
           myStore.updateType(res.data.list[0].type);
           myStore.updateList(
-            res.data.list[0].brands.filter((brand) => !brand.isFrozen),
+            res.data.list[0].brands
+              .filter((brand) => !brand.isFrozen)
+              .filter(
+                (b) =>
+                  b.device.startsWith("A") ||
+                  (b.device.startsWith("M") && isMobile),
+              ),
           );
 
           myStore.updateRibbons(res.data.ribbons || []);
