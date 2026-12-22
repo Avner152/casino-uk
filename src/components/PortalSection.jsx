@@ -12,6 +12,9 @@ import { importImages } from "../App";
 import { appendQueryParams } from "../json/helpers";
 
 const PortalSection = observer(({ captchaToken }) => {
+  const isDesktop = useMediaQuery({ query: "(min-width: 1024px)" });
+  const isMobile = useMediaQuery({ query: "(max-width: 767px)" });
+
   const list = toJS(myStore.list);
   captchaToken = true;
 
@@ -72,7 +75,7 @@ const PortalSection = observer(({ captchaToken }) => {
 
     fetchIp();
     userIp && fetchData();
-  }, [search, list.length, userIp]);
+  }, [search, list.length, userIp, isMobile]);
 
   let homepageIcons = importImages(
     require.context("../assets/homepage-icons", false, /\.(svg)$/),
@@ -96,20 +99,6 @@ const PortalSection = observer(({ captchaToken }) => {
       text: "Advertiser Disclosure",
     },
   ];
-
-  // const images = importImages(
-  //   require.context("../assets/logos", false, /\.(png|jpe?g|svg)$/)
-  // );
-
-  // const importedIcons = importImages(
-  //   require.context("../assets/icons", false, /\.(svg)$/)
-  // );
-
-  const isDesktop = useMediaQuery({ query: "(min-width: 1024px)" });
-  // const isTablet = useMediaQuery({
-  //   query: "(min-width: 768px) and (max-width: 1023px)",
-  // });
-  const isMobile = useMediaQuery({ query: "(max-width: 767px)" });
 
   return (
     <div className="min-vh-75 w-60 md-w-75 sm-w-100 mx-auto">
